@@ -41,4 +41,4 @@ Tosshot 是一款照片整理工具，旨在帮助用户高效管理手机相册
 
 如果您对本隐私政策有任何疑问，请通过以下方式联系我们：
 
-- GitHub：[https://github.com/peng-gang/Tosshot](https://github.com/peng-gang/Tosshot)
+- GitHub：[https://github.com/JellyP/Tosshot-Privacy](https://github.com/JellyP/Tosshot-Privacy)

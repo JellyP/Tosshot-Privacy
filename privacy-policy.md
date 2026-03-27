@@ -41,4 +41,4 @@ We may update this privacy policy from time to time. Any changes will be reflect
 
 If you have any questions about this privacy policy, please contact us at:
 
-- GitHub: [https://github.com/peng-gang/Tosshot](https://github.com/peng-gang/Tosshot)
+- GitHub: [https://github.com/JellyP/Tosshot-Privacy](https://github.com/JellyP/Tosshot-Privacy)
